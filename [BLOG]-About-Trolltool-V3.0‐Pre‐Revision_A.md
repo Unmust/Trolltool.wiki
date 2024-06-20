@@ -14,8 +14,6 @@ Here is it's showcase before it's first release!
 
 *-Trolltool now has a calculator built in!*
 
-*-Trolltool can now schedule a shutdown.*
-
 ## Screenshots
 
 ![image](https://github.com/Frr0nt/Trolltool/assets/116831251/e0260fd6-154b-42ce-8944-c5269d1d611d)
