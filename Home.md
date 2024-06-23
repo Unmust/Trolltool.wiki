@@ -6,4 +6,4 @@ In this wiki, you will learn everything about Trolltool!
 
 Get the latest info of Trolltool from me!
 
-### Development blogs, documentation and more!
+Development blogs, documentation and more!
